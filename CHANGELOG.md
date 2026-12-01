@@ -5,11 +5,15 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+<a id="v5.2.0"></a>
+## [5.2.0] - 2026-12-01
+
+Dependency refresh. **No API changes** — Promise and Effect APIs are the same as 5.1.0.
 
 ### Changed
 
-- `effect` `~4.1.7` (still tilde-pinned: `effect/http` is `@stability unstable`), `fast-xml-parser` ^5.12.1, `fast-xml-builder` ^1.3.2. No API changes.
+- `effect` `~4.1.7` (still tilde-pinned: `effect/http` is `@stability unstable`), `fast-xml-parser` ^5.12.1, `fast-xml-builder` ^1.3.2.
+- **Effect consumers:** composing the SDK's Layers / runtime with your own program now needs `effect` 4.1.x — with 4.0.x you would get two copies of `effect` and mismatched types. Promise-only users are not affected.
 - Dev tooling: Biome 2.6.9 (config migrated), Vitest 5.1.2, Vite 8.4.0, tsdown 0.23.7.
 - CI on GitHub Actions (Node 22 / 24 / 26: lint, typecheck, test, build) and Dependabot (weekly npm + Actions updates, `effect` in its own PR).
 
