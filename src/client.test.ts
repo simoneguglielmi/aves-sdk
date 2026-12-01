@@ -64,7 +64,7 @@ describe("AvesClient", () => {
 		});
 	});
 
-	describe("search", () => {
+	describe("master.search", () => {
 		it("should make search request and return camelCase response", async () => {
 			onRequest = () => ({
 				status: 200,
@@ -692,7 +692,7 @@ describe("AvesClient", () => {
 		});
 	});
 
-	describe("search", () => {
+	describe("packages.search", () => {
 		it("should search packages and return camelCase package list", async () => {
 			let capturedBody = "";
 			onRequest = ({ body }) => {
