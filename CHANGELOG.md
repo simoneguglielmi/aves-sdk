@@ -5,6 +5,14 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- `effect` `~4.1.7` (still tilde-pinned: `effect/http` is `@stability unstable`), `fast-xml-parser` ^5.12.1, `fast-xml-builder` ^1.3.2. No API changes.
+- Dev tooling: Biome 2.6.9 (config migrated), Vitest 5.1.2, Vite 8.4.0, tsdown 0.23.7.
+- CI on GitHub Actions (Node 22 / 24 / 26: lint, typecheck, test, build) and Dependabot (weekly npm + Actions updates, `effect` in its own PR).
+
 <a id="v5.1.0"></a>
 ## [5.1.0] - 2026-10-21
 
